@@ -1,6 +1,6 @@
 # Ex.No.-1.2-Design and Draft the given 2D Sketches in modelling software.
 
-## DATE: 06-10-2026
+## DATE: 09-10-2026
 ## NAME: YOGAVARSHINI S
 ## REF NO.: 26017818
 ## AIM
